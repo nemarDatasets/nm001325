@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
+  "description": "A dataset of high-density surface electromyography (HD-sEMG) recordings from 20 healthy right-handed adults performing 65 isometric single- and multi-degree-of-freedom hand and wrist gestures. Signals were recorded at 2048 Hz from 128 channels covering the volar flexors and dorsal extensors of the right forearm. The data are converted to BIDS-EMG with channel quality annotations and both cue-based and force-adjusted event timings.",
+  "methods_description": "Continuous 2048 Hz HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 electrode grids (10 mm inter-electrode distance) placed over the flexor and extensor sides of the right forearm, with a 10-900 Hz hardware bandpass. Each gesture was performed in 5 repetitions separated by 5 s rest intervals. Channels were scored with interquartile outlier scores and channel 128 was marked bad.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Nebojsa Malesevic": {},
     "Alexander Olsson": {},
@@ -13,48 +18,6 @@
     "Anders Bjorkman": {},
     "Christian Antfolk": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.12807968.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41597-021-00843-9",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001325",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001325",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "48.46 GB (22 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "A BIDS-formatted release of high-density surface electromyography (HD-sEMG) recordings from 20 healthy right-handed adults performing 65 isometric single- and multi-degree-of-freedom hand and wrist gestures. Signals were recorded at 2048 Hz from 128 channels covering the volar flexor and dorsal extensor muscles of the right forearm. The dataset includes channel quality annotations and event timings for both prompted cues and force-adjusted contraction intervals.",
-  "methods_description": "HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 grids (10 mm inter-electrode distance) placed over the forearm flexors and extensors, at 2048 Hz with a 10-900 Hz hardware bandpass. Each participant performed 66 movement blocks of 5 repetitions separated by 5 s rest intervals. An offline zero-phase 50 Hz bandstop filter was applied. Channels were flagged as bad using interquartile outlier scores.",
   "keywords": [
     {
       "term": "Electromyography",
@@ -77,5 +40,42 @@
       "term": "gesture recognition"
     }
   ],
-  "source_hash": "ddc52e60d7e77461ea83fb6a64f3970802b248bd984c2be5e980312330fcd8cd"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.12807968.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-021-00843-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001325",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001325",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "48.46 GB (22 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "1c109ca12163fca11225b578f5021118e32e629095c46e092bc4e8cf62a2a367"
 }
