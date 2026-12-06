@@ -1,0 +1,15 @@
+{
+  "notch": {
+    "Description": "Center frequency of offline zero-phase power-line bandstop filter",
+    "Units": "Hz"
+  },
+  "reference": {
+    "Description": "Differential derivation and reference electrode scheme"
+  },
+  "target_muscle": {
+    "Description": "Forearm compartment covered by the 8x8 HD-sEMG electrode grid"
+  },
+  "status_description": {
+    "Description": "Outlier score (p99 > Q3 + 1.5*IQR) or bipolar boundary note from Malesevic et al. (2021)"
+  }
+}

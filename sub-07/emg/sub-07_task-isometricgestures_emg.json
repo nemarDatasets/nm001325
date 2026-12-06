@@ -1,0 +1,35 @@
+{
+  "TaskName": "isometricgestures",
+  "Manufacturer": "OT Bioelettronica",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": {
+    "NotchFilter": {
+      "CenterFrequencyHz": 50.0,
+      "BandwidthHz": 4.0,
+      "FilterOrder": 3,
+      "Type": "Zero-phase Butterworth bandstop (filtfilt)"
+    }
+  },
+  "RecordingDuration": 3295.2134,
+  "RecordingType": "continuous",
+  "EMGReference": "longitudinal consecutive-contact differential mode with wrist ribbon reference",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Two 64-contact 8x8 HD-sEMG grids (OT Bioelettronica ELSCH064NM3, 10 mm inter-electrode distance) positioned ~3 cm distal to the elbow and ~2 cm from the ulna over the volar (FLEX01-FLEX64) and dorsal (EXT01-EXT64) right forearm, recorded in longitudinal consecutive-contact differential mode with a wrist ribbon reference.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 128,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "65 isometric single- and multi-DoF hand and wrist gestures (66 movement blocks x 5 repetitions of ~5 s hold separated by 5 s rest) inside a 9-strain-gauge right-hand force measurement rig.",
+  "ManufacturersModelName": "Quattrocento (5x connector preamplifier, 150x total gain)",
+  "InstitutionName": "Lund University",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 10.0,
+      "HighCutoffHz": 900.0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "handedness": {
+    "Description": "Participant handedness (all 20 participants were right-handed per Malesevic et al., 2021)",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  }
+}

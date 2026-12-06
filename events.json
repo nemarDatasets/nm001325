@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Onset of visual/auditory movement cue or force-estimated isometric contraction relative to start of recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Duration of cue presentation or force-estimated isometric contraction",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Event category encoding timing source (cue vs force_adjusted) and isometric gesture code (01..65)",
+    "LongName": "Event category"
+  },
+  "gesture_code": {
+    "Description": "Integer movement class index (1..65) from Online-only Table 1 of Malesevic et al. (2021)"
+  },
+  "repetition": {
+    "Description": "Repetition index (1..5) within the 5-repetition block for that movement"
+  }
+}
