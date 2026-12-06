@@ -2,7 +2,7 @@
 
 ## Overview
 
-Continuous 2048 Hz 128-channel high-density surface electromyography (HD-sEMG; OT Bioelettronica Quattrocento with two 64-contact `8 × 8` `ELSCH064NM3` 10 mm inter-electrode grids positioned over the volar flexors `FLEX01`–`FLEX64` and dorsal extensors `EXT01`–`EXT64` of the right forearm, `10–900 Hz` hardware bandpass, offline zero-phase `50 Hz` bandstop filter) recorded across 20 healthy right-handed adult participants (`sub-01`–`sub-20`, 14 male / 6 female, ages 25–57 years; per-subject sex/age not itemized in upstream files) performing 65 unique isometric single- and multi-degree-of-freedom hand and wrist gestures (`66` movement blocks × `5` repetitions separated by `5 s` rest intervals), converted to 24-bit BIDS-EMG (`*.bdf`, `DatasetType = "raw"`) from Figshare collection `10.6084/m9.figshare.c.5090861.v2` (`CC0-1.0`; Malešević et al., 2021, *Scientific Data*).
+Continuous 2048 Hz 128-channel high-density surface electromyography (HD-sEMG; OT Bioelettronica Quattrocento with two 64-contact `8 × 8` `ELSCH064NM3` 10 mm inter-electrode grids positioned over the volar flexors `FLEX01`–`FLEX64` and dorsal extensors `EXT01`–`EXT64` of the right forearm, `10–900 Hz` hardware bandpass, offline zero-phase `50 Hz` bandstop filter) recorded across 20 healthy right-handed adult participants (`sub-01`–`sub-20`, 14 male / 6 female, ages 25–57 years; per-subject sex/age not itemized in upstream files) performing 65 unique isometric single- and multi-degree-of-freedom hand and wrist gestures (`66` movement blocks × `5` repetitions separated by `5 s` rest intervals), converted to 24-bit BIDS-EMG (`*.bdf`, `DatasetType = "raw"`) from Figshare collection `figshare collection 5090861 (v2)` (`CC0-1.0`; Malešević et al., 2021, *Scientific Data*).
 
 ## Subset Scope, Channel Quality Annotations, and Event Timings
 
@@ -10,10 +10,14 @@ Continuous 2048 Hz 128-channel high-density surface electromyography (HD-sEMG; O
 - **Channel Quality**: Per Malešević et al. (2021, *Outlier scores*), channel 128 (`EXT64`, the terminal contact of the second electrode grid) is marked `status = "bad"` because it lacks a paired consecutive contact in longitudinal differential mode, and per-channel interquartile outlier scores (`outlier_scores_flexors`, `outlier_scores_extensors`) are preserved in `status_description` of `*_channels.tsv` (`status = "bad"` when `outlier_score > 5`).
 - **Events**: Both prompted visual/auditory stimulus cue intervals (`cue_gesture_01`–`cue_gesture_65` from `class` / `repetition`) and force-threshold-adjusted contraction intervals (`force_adjusted_gesture_01`–`force_adjusted_gesture_65` from `adjusted_class` / `adjusted_repetition`) are preserved in `*_events.tsv`.
 
+## Multi-Part Figshare Collection Structure
+
+- **Constituent Subject Articles (`CC0-1.0`)**: Parent Figshare collection `figshare collection 5090861 (v2)` groups 20 individual `CC0-1.0` dataset articles (`Subject_1` , `Subject_2` , `Subject_3` , `Subject_4` , `Subject_5` , `Subject_6` , `Subject_7` , `Subject_8` , `Subject_9` , `Subject_10` , `Subject_11` , `Subject_12` , `Subject_13` , `Subject_14` , `Subject_15` , `Subject_16` , `Subject_17` , `Subject_18` , `Subject_19` , `Subject_20` ); `SourceDatasets[0]` anchors `Subject_1`  for DataCite `CC0-1.0` license resolution while all 20 constituent articles are included (`sub-01`–`sub-20`).
+
 ## Ethics and Source Links
 
 - **Ethics**: "All participants provided informed consent, and the study was approved by the Regional Ethical Review Board in Lund, Sweden (Dnr 2017-297)." (`10.1038/s41597-021-00843-9`)
-- **Upstream Dataset (version-pinned)**: https://doi.org/10.6084/m9.figshare.c.5090861.v2 (`CC0-1.0`)
+- **Upstream Dataset (version-pinned)**: https://springernature.figshare.com/collections/A_database_of_high-density_surface_electromyogram_signals_comprising_65_hand_gestures_performed_in_an_isometric_manner/5090861/2 (`CC0-1.0`)
 - **Companion Data Descriptor**: https://doi.org/10.1038/s41597-021-00843-9
 
 ## Derivatives
