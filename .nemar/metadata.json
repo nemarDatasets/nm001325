@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
-  "description": "A dataset of high-density surface electromyography (HD-sEMG) recordings from 20 healthy right-handed adults performing 65 isometric single- and multi-degree-of-freedom hand and wrist gestures. Signals were recorded at 2048 Hz from 128 channels covering the volar flexors and dorsal extensors of the right forearm. The data are converted to BIDS-EMG with channel quality annotations and both cue-based and force-adjusted event timings.",
-  "methods_description": "Continuous 2048 Hz HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 electrode grids (10 mm inter-electrode distance) placed over the flexor and extensor sides of the right forearm, with a 10-900 Hz hardware bandpass. Each gesture was performed in 5 repetitions separated by 5 s rest intervals. Channels were scored with interquartile outlier scores and channel 128 was marked bad.",
+  "description": "This dataset contains continuous 128-channel high-density surface electromyography (HD-sEMG) recordings from the right forearm of 20 healthy right-handed adults. Participants performed 65 isometric single- and multi-degree-of-freedom hand and wrist gestures, each repeated five times with rest intervals. The data are a BIDS-EMG conversion of a published Figshare collection, with channel quality annotations and both cue-based and force-adjusted event timings.",
+  "methods_description": "HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier. Two 8 × 8 electrode grids (10 mm inter-electrode distance) were placed over the volar flexors and dorsal extensors of the right forearm. The hardware bandpass was 10–900 Hz, and a 50 Hz bandstop filter was applied offline. Each participant completed 66 movement blocks of 5 repetitions separated by 5 s rest intervals. Channels were annotated for quality using interquartile outlier scores.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "HD-sEMG"
+      "term": "high-density surface EMG"
     },
     {
       "term": "hand gestures"
@@ -175,7 +175,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1c109ca12163fca11225b578f5021118e32e629095c46e092bc4e8cf62a2a367"
+  "source_hash": "e6e32d292d954e35fa91b4b97257e40ce60e8016db0abe472f66d55c64502af4"
 }
