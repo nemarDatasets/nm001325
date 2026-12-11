@@ -10,7 +10,7 @@
     "Elin Andersson",
     "Christian Cipriani",
     "Marco Controzzi",
-    "Anders Bjorkman",
+    "Anders Björkman",
     "Christian Antfolk"
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
@@ -29,10 +29,110 @@
   ],
   "SourceDatasets": [
     {
+      "URL": "https://springernature.figshare.com/collections/A_database_of_high-density_surface_electromyogram_signals_comprising_65_hand_gestures_performed_in_an_isometric_manner/5090861/2",
+      "DOI": "10.6084/m9.figshare.c.5090861.v2",
+      "Version": "2"
+    },
+    {
       "URL": "https://springernature.figshare.com/articles/dataset/Subject_1/12807968/1",
       "DOI": "10.6084/m9.figshare.12807968.v1",
       "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_2/12807971/1",
+      "DOI": "10.6084/m9.figshare.12807971.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_3/12807974/1",
+      "DOI": "10.6084/m9.figshare.12807974.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_4/12807977/1",
+      "DOI": "10.6084/m9.figshare.12807977.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_5/12807986/2",
+      "DOI": "10.6084/m9.figshare.12807986.v2",
+      "Version": "2"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_6/12807980/1",
+      "DOI": "10.6084/m9.figshare.12807980.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_7/12807983/1",
+      "DOI": "10.6084/m9.figshare.12807983.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_8/12807989/1",
+      "DOI": "10.6084/m9.figshare.12807989.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_9/12807992/1",
+      "DOI": "10.6084/m9.figshare.12807992.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_10/12808007/1",
+      "DOI": "10.6084/m9.figshare.12808007.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_11/12808001/1",
+      "DOI": "10.6084/m9.figshare.12808001.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_12/12807995/1",
+      "DOI": "10.6084/m9.figshare.12807995.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_13/12807998/1",
+      "DOI": "10.6084/m9.figshare.12807998.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_14/12808004/1",
+      "DOI": "10.6084/m9.figshare.12808004.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_15/12808013/1",
+      "DOI": "10.6084/m9.figshare.12808013.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_16/12808016/1",
+      "DOI": "10.6084/m9.figshare.12808016.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_17/12808019/1",
+      "DOI": "10.6084/m9.figshare.12808019.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_18/12808010/1",
+      "DOI": "10.6084/m9.figshare.12808010.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_19/12808022/1",
+      "DOI": "10.6084/m9.figshare.12808022.v1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Subject_20/12808025/1",
+      "DOI": "10.6084/m9.figshare.12808025.v1",
+      "Version": "1"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
