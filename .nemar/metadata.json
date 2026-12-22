@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
   "description": "A BIDS conversion of a database of continuous 128-channel high-density surface electromyography (HD-sEMG) recorded from the right forearm of 20 healthy adults. Participants performed 65 isometric single- and multi-degree-of-freedom hand and wrist gestures, each repeated five times with rest intervals between repetitions. The data include per-channel quality annotations and events marking both prompted cues and force-adjusted contraction intervals. They are intended for gesture recognition and myoelectric control research.",
-  "methods_description": "HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier and two 64-contact (8×8) electrode grids with 10 mm inter-electrode distance. The grids were placed over the volar flexors and dorsal extensors of the right forearm. The hardware bandpass was 10–900 Hz, and a 50 Hz zero-phase bandstop filter was applied offline. Each participant completed 66 movement blocks of 5 repetitions separated by 5 s rest intervals. Recordings were stored as 24-bit BDF. Channel quality was flagged using interquartile outlier scores.",
+  "methods_description": "HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier and two 64-contact (8\u00d78) electrode grids with 10 mm inter-electrode distance. The grids were placed over the volar flexors and dorsal extensors of the right forearm. The hardware bandpass was 10\u2013900 Hz, and a 50 Hz zero-phase bandstop filter was applied offline. Each participant completed 66 movement blocks of 5 repetitions separated by 5 s rest intervals. Recordings were stored as 24-bit BDF. Channel quality was flagged using interquartile outlier scores.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +15,7 @@
     "Marco Controzzi": {
       "orcid": "0000-0003-2135-0707"
     },
-    "Anders Björkman": {},
+    "Anders Bj\u00f6rkman": {},
     "Christian Antfolk": {}
   },
   "keywords": [
@@ -52,102 +52,102 @@
     {
       "identifier": "10.6084/m9.figshare.12807968.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807971.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807974.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807977.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807986.v2",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807980.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807983.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807989.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807992.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808007.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808001.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807995.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12807998.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808004.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808013.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808016.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808019.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808010.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808022.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.12808025.v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1038/s41597-021-00843-9",

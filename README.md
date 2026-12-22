@@ -6,7 +6,7 @@ Continuous 2048 Hz 128-channel high-density surface electromyography (HD-sEMG; O
 
 ## Subset Scope, Channel Quality Annotations, and Event Timings
 
-- **Scope**: All 20 participant MATLAB v7.3 files (`s1.mat`–`s20.mat`, including the version 2 replacement of `s5.mat` in `Subject_5` `10.6084/m9.figshare.12807986.v2`) are converted to continuous 128-channel 24-bit BIDS-EMG `.bdf` recordings (`sub-01`–`sub-20`, `task-isometricgestures`). Auxiliary strain-gauge voltage matrices (`force`, `L × 9`) and Boolean DoF lookup matrices (`labels`, `adjusted_label`) remain in the upstream MATLAB files and are omitted here so the BIDS electrophysiological recordings contain strictly the 128 forearm HD-sEMG channels.
+- **Scope**: All 20 participant MATLAB v7.3 files (`s1.mat`–`s20.mat`, including the version 2 replacement of `s5.mat` in `Subject_5` (`m9.figshare.12807986.v2`, DOI prefix `10.6084/`)) are converted to continuous 128-channel 24-bit BIDS-EMG `.bdf` recordings (`sub-01`–`sub-20`, `task-isometricgestures`). Auxiliary strain-gauge voltage matrices (`force`, `L × 9`) and Boolean DoF lookup matrices (`labels`, `adjusted_label`) remain in the upstream MATLAB files and are omitted here so the BIDS electrophysiological recordings contain strictly the 128 forearm HD-sEMG channels.
 - **Channel Quality**: Per Malešević et al. (2021, *Outlier scores*), channel 128 (`EXT64`, the terminal contact of the second electrode grid) is marked `status = "bad"` because it lacks a paired consecutive contact in longitudinal differential mode, and per-channel interquartile outlier scores (`outlier_scores_flexors`, `outlier_scores_extensors`) are preserved in `status_description` of `*_channels.tsv` (`status = "bad"` when `outlier_score > 5`).
 - **Events**: Both prompted visual/auditory stimulus cue intervals (`cue_gesture_01`–`cue_gesture_65` from `class` / `repetition`) and force-threshold-adjusted contraction intervals (`force_adjusted_gesture_01`–`force_adjusted_gesture_65` from `adjusted_class` / `adjusted_repetition`) are preserved in `*_events.tsv`.
 
@@ -15,28 +15,28 @@ Continuous 2048 Hz 128-channel high-density surface electromyography (HD-sEMG; O
 - **Primary Collection Source**: `A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner`, Figshare Collection Version `2`, DOI [`10.6084/m9.figshare.c.5090861.v2`](https://doi.org/10.6084/m9.figshare.c.5090861.v2) (https://springernature.figshare.com/collections/A_database_of_high-density_surface_electromyogram_signals_comprising_65_hand_gestures_performed_in_an_isometric_manner/5090861/2).
 - **Constituent Subject Articles (`20` items, `CC0-1.0`)**: Primary `SourceDatasets[0]` cites the version 2 Figshare collection (`10.6084/m9.figshare.c.5090861.v2`), followed by all 20 exact constituent Figshare dataset article versions (`Subject_1`–`Subject_4` and `Subject_6`–`Subject_20` at `v1`; `Subject_5` at `v2`). All 20 constituent dataset articles are individually licensed under `CC0-1.0` on Figshare and DataCite (the collection wrapper metadata record `10.6084/m9.figshare.c.5090861.v2` carries `CC-BY-4.0` on DataCite).
 
-| BIDS Subject | Figshare Article | Source MAT | Version | Versioned DOI | Article License |
+| BIDS Subject | Figshare Article | Source MAT | Version | Versioned ID (`10.6084/...`) | Article License |
 | --- | --- | --- | --- | --- | --- |
-| `sub-01` | `Subject_1` | `s1.mat` | `v1` | `10.6084/m9.figshare.12807968.v1` | `CC0-1.0` |
-| `sub-02` | `Subject_2` | `s2.mat` | `v1` | `10.6084/m9.figshare.12807971.v1` | `CC0-1.0` |
-| `sub-03` | `Subject_3` | `s3.mat` | `v1` | `10.6084/m9.figshare.12807974.v1` | `CC0-1.0` |
-| `sub-04` | `Subject_4` | `s4.mat` | `v1` | `10.6084/m9.figshare.12807977.v1` | `CC0-1.0` |
-| `sub-05` | `Subject_5` | `s5.mat` | `v2` | `10.6084/m9.figshare.12807986.v2` | `CC0-1.0` |
-| `sub-06` | `Subject_6` | `s6.mat` | `v1` | `10.6084/m9.figshare.12807980.v1` | `CC0-1.0` |
-| `sub-07` | `Subject_7` | `s7.mat` | `v1` | `10.6084/m9.figshare.12807983.v1` | `CC0-1.0` |
-| `sub-08` | `Subject_8` | `s8.mat` | `v1` | `10.6084/m9.figshare.12807989.v1` | `CC0-1.0` |
-| `sub-09` | `Subject_9` | `s9.mat` | `v1` | `10.6084/m9.figshare.12807992.v1` | `CC0-1.0` |
-| `sub-10` | `Subject_10` | `s10.mat` | `v1` | `10.6084/m9.figshare.12808007.v1` | `CC0-1.0` |
-| `sub-11` | `Subject_11` | `s11.mat` | `v1` | `10.6084/m9.figshare.12808001.v1` | `CC0-1.0` |
-| `sub-12` | `Subject_12` | `s12.mat` | `v1` | `10.6084/m9.figshare.12807995.v1` | `CC0-1.0` |
-| `sub-13` | `Subject_13` | `s13.mat` | `v1` | `10.6084/m9.figshare.12807998.v1` | `CC0-1.0` |
-| `sub-14` | `Subject_14` | `s14.mat` | `v1` | `10.6084/m9.figshare.12808004.v1` | `CC0-1.0` |
-| `sub-15` | `Subject_15` | `s15.mat` | `v1` | `10.6084/m9.figshare.12808013.v1` | `CC0-1.0` |
-| `sub-16` | `Subject_16` | `s16.mat` | `v1` | `10.6084/m9.figshare.12808016.v1` | `CC0-1.0` |
-| `sub-17` | `Subject_17` | `s17.mat` | `v1` | `10.6084/m9.figshare.12808019.v1` | `CC0-1.0` |
-| `sub-18` | `Subject_18` | `s18.mat` | `v1` | `10.6084/m9.figshare.12808010.v1` | `CC0-1.0` |
-| `sub-19` | `Subject_19` | `s19.mat` | `v1` | `10.6084/m9.figshare.12808022.v1` | `CC0-1.0` |
-| `sub-20` | `Subject_20` | `s20.mat` | `v1` | `10.6084/m9.figshare.12808025.v1` | `CC0-1.0` |
+| `sub-01` | `Subject_1` | `s1.mat` | `v1` | `m9.figshare.12807968.v1` | `CC0-1.0` |
+| `sub-02` | `Subject_2` | `s2.mat` | `v1` | `m9.figshare.12807971.v1` | `CC0-1.0` |
+| `sub-03` | `Subject_3` | `s3.mat` | `v1` | `m9.figshare.12807974.v1` | `CC0-1.0` |
+| `sub-04` | `Subject_4` | `s4.mat` | `v1` | `m9.figshare.12807977.v1` | `CC0-1.0` |
+| `sub-05` | `Subject_5` | `s5.mat` | `v2` | `m9.figshare.12807986.v2` | `CC0-1.0` |
+| `sub-06` | `Subject_6` | `s6.mat` | `v1` | `m9.figshare.12807980.v1` | `CC0-1.0` |
+| `sub-07` | `Subject_7` | `s7.mat` | `v1` | `m9.figshare.12807983.v1` | `CC0-1.0` |
+| `sub-08` | `Subject_8` | `s8.mat` | `v1` | `m9.figshare.12807989.v1` | `CC0-1.0` |
+| `sub-09` | `Subject_9` | `s9.mat` | `v1` | `m9.figshare.12807992.v1` | `CC0-1.0` |
+| `sub-10` | `Subject_10` | `s10.mat` | `v1` | `m9.figshare.12808007.v1` | `CC0-1.0` |
+| `sub-11` | `Subject_11` | `s11.mat` | `v1` | `m9.figshare.12808001.v1` | `CC0-1.0` |
+| `sub-12` | `Subject_12` | `s12.mat` | `v1` | `m9.figshare.12807995.v1` | `CC0-1.0` |
+| `sub-13` | `Subject_13` | `s13.mat` | `v1` | `m9.figshare.12807998.v1` | `CC0-1.0` |
+| `sub-14` | `Subject_14` | `s14.mat` | `v1` | `m9.figshare.12808004.v1` | `CC0-1.0` |
+| `sub-15` | `Subject_15` | `s15.mat` | `v1` | `m9.figshare.12808013.v1` | `CC0-1.0` |
+| `sub-16` | `Subject_16` | `s16.mat` | `v1` | `m9.figshare.12808016.v1` | `CC0-1.0` |
+| `sub-17` | `Subject_17` | `s17.mat` | `v1` | `m9.figshare.12808019.v1` | `CC0-1.0` |
+| `sub-18` | `Subject_18` | `s18.mat` | `v1` | `m9.figshare.12808010.v1` | `CC0-1.0` |
+| `sub-19` | `Subject_19` | `s19.mat` | `v1` | `m9.figshare.12808022.v1` | `CC0-1.0` |
+| `sub-20` | `Subject_20` | `s20.mat` | `v1` | `m9.figshare.12808025.v1` | `CC0-1.0` |
 
 ## Ethics and Source Citation
 
