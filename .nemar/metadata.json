@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
-  "description": "A BIDS-EMG conversion of a database of continuous 128-channel high-density surface electromyography (HD-sEMG) recorded from the right forearm of 20 healthy adults. Participants performed 65 isometric single- and multi-degree-of-freedom hand and wrist gestures, with five repetitions per gesture separated by rest intervals. The dataset provides channel quality annotations and both cue-based and force-adjusted gesture event timings, supporting research on gesture recognition and myoelectric control.",
-  "methods_description": "HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8×8 electrode grids (10 mm inter-electrode distance) placed over the volar flexors and dorsal extensors of the right forearm. A 10–900 Hz hardware bandpass was applied. Participants performed 66 movement blocks of 5 repetitions each, separated by 5 s rests. The data were converted to 24-bit BDF in BIDS-EMG format, and channel outlier scores were used to flag bad channels.",
+  "description": "A BIDS-EMG conversion of a high-density surface electromyography (HD-sEMG) database from 20 healthy right-handed adults performing 65 isometric single- and multi-degree-of-freedom hand and wrist gestures. Continuous 128-channel recordings at 2048 Hz were made over the volar flexor and dorsal extensor muscles of the right forearm. Each recording includes channel quality annotations and event timings for both prompted gesture cues and force-adjusted contraction intervals.",
+  "methods_description": "HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 electrode grids (10 mm inter-electrode distance) placed over the volar flexors and dorsal extensors of the right forearm. The hardware bandpass was 10-900 Hz, and recordings were sampled at 2048 Hz. Each participant performed 66 movement blocks with 5 repetitions per gesture, separated by 5 s rest intervals. An offline 50 Hz bandstop filter was applied. Channels were flagged as bad based on interquartile outlier scores.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,9 +38,6 @@
     },
     {
       "term": "gesture recognition"
-    },
-    {
-      "term": "myoelectric control"
     }
   ],
   "related_identifiers": [
@@ -81,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "aa6ff0a970bf07393036d5e46ccc7bb17cca35a65832311aa1a5970c1a08c069"
+  "source_hash": "f6d9fd2cf66a6e2651d69d0e0b1a6308a28e2653afb6e98e563e88a0f0d1512c"
 }
