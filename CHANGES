@@ -1,3 +1,6 @@
+1.0.5	2026-12-22
+  - Removed internal CLI reference from the 1.0.1 changelog entry and bumped Version to 1.0.5.
+
 1.0.4	2026-12-22
   - Scoped dataset_description.json SourceDatasets to the Figshare v2 collection (10.6084/m9.figshare.c.5090861.v2) while retaining all 20 constituent article IDs and versions (including Subject_5 v2) in the README.md table and .nemar/metadata.json provenance; bumped Version to 1.0.4.
 
@@ -10,7 +13,7 @@
   - Keep the exact Figshare collection title as Name and track text/JSON/TSV/HTML metadata files in regular Git via .gitattributes.
 
 1.0.1	2026-12-06
-  - Anchor SourceDatasets[0] to Subject_1 DataCite CC0-1.0 record (10.6084/m9.figshare.12807968.v1) and enumerate all 20 constituent Figshare articles in README.md so nemar-cli license-check resolves CC0-1.0 cleanly without hitting its 10-entry source cap.
+  - Anchor SourceDatasets[0] to Subject_1 DataCite CC0-1.0 record (10.6084/m9.figshare.12807968.v1) and document all 20 constituent Figshare articles in README.md for transparent per-subject provenance.
 
 1.0.0	2026-12-06
   - Initial BIDS-EMG BDF conversion of all 20 participants' continuous 2048 Hz 128-channel forearm HD-sEMG recordings across 65 isometric hand gestures from Figshare collection 10.6084/m9.figshare.c.5090861.v2.
