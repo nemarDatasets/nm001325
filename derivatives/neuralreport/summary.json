@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-06T18:43:21+00:00",
-  "dataset_id": "bids",
+  "dataset_id": "nm001325",
   "dataset_title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
   "modality": "emg",
   "wrapper_class": "BidsEmg",

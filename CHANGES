@@ -1,9 +1,13 @@
-1.0.2 2026-12-11
+1.0.3	2026-12-22
+  - Added official CC0-1.0 LICENSE matching dataset_description.json.
+  - Removed internal CLI reference and added Directory layout in README.md; set derivatives/neuralreport/summary.json dataset_id to nm001325; normalized tab-delimited CHANGES headers and bumped Version to 1.0.3.
+
+1.0.2	2026-12-11
   - Set primary SourceDatasets[0] to Figshare collection version 2 (10.6084/m9.figshare.c.5090861.v2) and retain all 20 constituent article versions (including Subject_5 v2, 10.6084/m9.figshare.12807986.v2) in SourceDatasets and README.md.
   - Keep the exact Figshare collection title as Name and track text/JSON/TSV/HTML metadata files in regular Git via .gitattributes.
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - Anchor SourceDatasets[0] to Subject_1 DataCite CC0-1.0 record (10.6084/m9.figshare.12807968.v1) and enumerate all 20 constituent Figshare articles in README.md so nemar-cli license-check resolves CC0-1.0 cleanly without hitting its 10-entry source cap.
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Initial BIDS-EMG BDF conversion of all 20 participants' continuous 2048 Hz 128-channel forearm HD-sEMG recordings across 65 isometric hand gestures from Figshare collection 10.6084/m9.figshare.c.5090861.v2.
