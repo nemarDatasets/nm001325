@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A database of high-density surface electromyogram signals comprising 65 hand gestures performed in an isometric manner",
-  "description": "A BIDS-formatted collection of continuous 128-channel high-density surface electromyography (HD-sEMG) recordings from the right forearm of 20 healthy adults. Participants performed 65 isometric single- and multi-degree-of-freedom hand and wrist gestures, with repeated trials separated by rest intervals. The recordings were converted to BDF from the original Figshare collection and include channel quality annotations and cue- and force-adjusted gesture events.",
-  "methods_description": "HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 electrode grids (10 mm inter-electrode distance) over the volar flexors and dorsal extensors of the right forearm. The hardware bandpass was 10-900 Hz, and a 50 Hz bandstop filter was applied offline. Each participant performed 66 movement blocks of 5 repetitions, separated by 5 s rest intervals.",
+  "description": "A BIDS conversion of a high-density surface electromyography (HD-sEMG) database from 20 healthy right-handed adults performing 65 isometric single- and multi-degree-of-freedom hand and wrist gestures. Recordings use 128 channels at 2048 Hz over the volar flexor and dorsal extensor muscles of the right forearm. The dataset includes channel quality annotations and event timings for both prompted cues and force-adjusted contraction intervals.",
+  "methods_description": "HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier and two 64-contact 8x8 electrode grids (10 mm inter-electrode distance) on the right forearm, at 2048 Hz with a 10-900 Hz hardware bandpass. Each participant performed 66 movement blocks of 5 repetitions separated by 5 s rest intervals. The data were converted from MATLAB files to 24-bit BDF. Channels were flagged as bad using interquartile outlier scores.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,10 +34,10 @@
       "term": "isometric contraction"
     },
     {
-      "term": "gesture recognition"
+      "term": "forearm"
     },
     {
-      "term": "forearm"
+      "term": "gesture recognition"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7fcd6d26164684d4003a1499615b56e9bb0af6736b3312637e2bfe4bdc1a696f"
+  "source_hash": "77a4c86c06d169681d6df99883394bc8c730365b80774a1e21483ecddbbd314e"
 }
